@@ -1,0 +1,138 @@
+{
+  "rollup.config.ts": {
+    "@stylistic/no-extra-parens": {
+      "count": 2
+    },
+    "sonarjs/super-linear-regex": {
+      "count": 2
+    },
+    "unicorn/require-spread-parentheses": {
+      "count": 1
+    }
+  },
+  "src/amazon/add-bought-kindle-book-to-booklog/booklog/handleOpenedFromAmazon.ts": {
+    "unicorn/prefer-early-return": {
+      "count": 1
+    }
+  },
+  "src/amazon/normalize-internal-links/extractAsin.ts": {
+    "unicorn/prefer-regexp-exec": {
+      "count": 1
+    }
+  },
+  "src/amazon/redirect-to-normalized-url/extractAsin.ts": {
+    "unicorn/prefer-regexp-exec": {
+      "count": 1
+    }
+  },
+  "src/amazon/redirect-to-normalized-url/main.ts": {
+    "unicorn/prefer-location-assign": {
+      "count": 1
+    }
+  },
+  "src/dev.ts": {
+    "unicorn/no-empty-file": {
+      "count": 1
+    }
+  },
+  "src/disk-station/video-station/play-with-vlc/MediaInfoDialogElement.ts": {
+    "unicorn/consistent-class-member-order": {
+      "count": 1
+    }
+  },
+  "src/disk-station/video-station/play-with-vlc/PlayButtonElement.ts": {
+    "unicorn/class-reference-in-static-methods": {
+      "count": 1
+    },
+    "unicorn/consistent-class-member-order": {
+      "count": 1
+    },
+    "unicorn/prefer-await": {
+      "count": 1
+    }
+  },
+  "src/dmm/books/add-filter-button-on-bookmark-page/BookmarkElement.ts": {
+    "unicorn/consistent-class-member-order": {
+      "count": 1
+    },
+    "unicorn/prefer-combined-guards": {
+      "count": 1
+    },
+    "unicorn/prefer-scoped-selector": {
+      "count": 1
+    }
+  },
+  "src/eiga-dot-com/hide-movie/dom/createHideButtonItemElement.ts": {
+    "unicorn/prefer-await": {
+      "count": 1
+    },
+    "unicorn/prefer-early-return": {
+      "count": 1
+    },
+    "unicorn/prefer-global-this": {
+      "count": 1
+    }
+  },
+  "src/eiga-dot-com/hide-movie/dom/element/MovieElement.ts": {
+    "unicorn/prefer-scoped-selector": {
+      "count": 1
+    }
+  },
+  "src/eiga-dot-com/hide-movie/dom/findMovieElements.ts": {
+    "unicorn/prefer-array-from-map": {
+      "count": 1
+    }
+  },
+  "src/eiga-dot-com/hide-movie/main.ts": {
+    "unicorn/prefer-await": {
+      "count": 1
+    }
+  },
+  "src/qiita/improve-old-article-alert/Article.ts": {
+    "@stylistic/quote-props": {
+      "count": 1
+    }
+  },
+  "src/tabelog/blocker/BlockButtonsAppender.ts": {
+    "unicorn/consistent-class-member-order": {
+      "count": 1
+    },
+    "unicorn/prefer-await": {
+      "count": 1
+    },
+    "unicorn/prefer-early-return": {
+      "count": 1
+    },
+    "unicorn/prefer-global-this": {
+      "count": 1
+    }
+  },
+  "src/tabelog/blocker/RestaurantHider.ts": {
+    "unicorn/consistent-class-member-order": {
+      "count": 1
+    }
+  },
+  "src/tabelog/blocker/appendStyle.ts": {
+    "unicorn/prefer-string-raw": {
+      "count": 1
+    }
+  },
+  "src/tabelog/blocker/main.ts": {
+    "unicorn/prefer-array-from-map": {
+      "count": 1
+    },
+    "unicorn/prefer-await": {
+      "count": 1
+    }
+  },
+  "src/util/cloneNode.test.ts": {
+    "unicorn/better-dom-traversing": {
+      "count": 1
+    }
+  },
+  "src/util/findJsonLds.ts": {
+    "unicorn/prefer-array-from-map": {
+      "count": 1
+    }
+  }
+}
