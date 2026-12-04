@@ -13,7 +13,7 @@
     "dev": "rollup --config rollup.config.ts --configPlugin typescript --watch",
     "lint": "eslint .",
     "lint:userscripts": "eslint --config eslint.userscripts.config.js 'dist/**/*.js'",
-    "test": "glob -c 'node --test --import tsx/esm' 'src/**/*.test.ts'"
+    "test": "node --test --import tsx/esm \"src/**/*.test.ts\""
   },
   "engines": {
     "node": "22.23.5"
@@ -27,14 +27,14 @@
     "dexie": "4.0.4",
     "eslint": "10.16.0",
     "eslint-plugin-userscripts": "0.5.6",
-    "glob": "11.0.1",
     "global-jsdom": "24.0.0",
     "jsdom": "24.0.0",
-    "rimraf": "6.0.1",
+    "rimraf": "6.1.4",
     "rollup": "4.29.2",
     "rollup-plugin-cleanup": "3.2.1",
     "rollup-plugin-watch": "1.0.4",
     "test-each": "7.0.0",
+    "tslib": "2.8.1",
     "tsx": "4.19.2",
     "typescript": "5.7.3",
     "userscript-metadata": "1.1.0"
