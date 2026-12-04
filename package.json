@@ -20,7 +20,7 @@
   },
   "devDependencies": {
     "@munierujp/eslint-config": "33.0.0",
-    "@rollup/plugin-typescript": "12.1.2",
+    "@rollup/plugin-typescript": "12.1.4",
     "@tsconfig/bases": "1.0.30",
     "@types/node": "20.12.14",
     "dayjs": "1.11.9",
