@@ -28,7 +28,7 @@
     "eslint": "10.16.0",
     "eslint-plugin-userscripts": "0.5.6",
     "global-jsdom": "24.0.0",
-    "jsdom": "24.0.0",
+    "jsdom": "25.0.1",
     "rimraf": "6.1.4",
     "rollup": "4.29.2",
     "rollup-plugin-cleanup": "3.2.1",
