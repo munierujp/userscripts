@@ -23,7 +23,7 @@
     "@rollup/plugin-typescript": "12.1.2",
     "@tsconfig/bases": "1.0.30",
     "@types/node": "20.12.14",
-    "dayjs": "1.11.9",
+    "dayjs": "1.11.23",
     "dexie": "4.0.4",
     "eslint": "10.16.0",
     "eslint-plugin-userscripts": "0.5.6",
