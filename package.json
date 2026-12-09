@@ -19,7 +19,7 @@
     "typecheck": "tsc -p tsconfig.test.json"
   },
   "engines": {
-    "node": "22.23.5"
+    "node": "22.24.0"
   },
   "devDependencies": {
     "@munierujp/eslint-config": "33.0.0",
