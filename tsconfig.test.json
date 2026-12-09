@@ -1,0 +1,16 @@
+{
+  "extends": [
+    "./tsconfig.json",
+    "@tsconfig/bases/node-ts"
+  ],
+  "compilerOptions": {
+    "noEmit": true
+  },
+  "include": [
+    "src/**/*.test.ts",
+    "src/**/*.d.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}

@@ -10,5 +10,6 @@
       "dom"
     ],
     "noPropertyAccessFromIndexSignature": false
-  }
+  },
+  "exclude": ["src/**/*.test.ts"]
 }
