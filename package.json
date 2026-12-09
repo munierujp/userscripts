@@ -13,7 +13,8 @@
     "dev": "rollup --config rollup.config.ts --configPlugin typescript --watch",
     "lint": "eslint .",
     "lint:userscripts": "eslint --config eslint.userscripts.config.js 'dist/**/*.js'",
-    "test": "node --test --import tsx/esm \"src/**/*.test.ts\""
+    "test": "node --test --import tsx/esm \"src/**/*.test.ts\"",
+    "typecheck": "tsc -p tsconfig.test.json"
   },
   "engines": {
     "node": "22.23.5"
@@ -22,7 +23,7 @@
     "@munierujp/eslint-config": "33.0.0",
     "@rollup/plugin-typescript": "12.1.2",
     "@tsconfig/bases": "1.0.30",
-    "@types/node": "20.12.14",
+    "@types/node": "22.20.7",
     "dayjs": "1.11.9",
     "dexie": "4.0.4",
     "eslint": "10.16.0",
@@ -36,7 +37,7 @@
     "test-each": "7.0.0",
     "tslib": "2.8.1",
     "tsx": "4.19.2",
-    "typescript": "5.7.3",
+    "typescript": "5.9.3",
     "userscript-metadata": "1.1.0"
   }
 }
