@@ -34,7 +34,7 @@
     "jsdom": "24.0.0",
     "lockfile-lint": "5.1.1",
     "rimraf": "6.1.4",
-    "rollup": "4.29.2",
+    "rollup": "4.59.0",
     "rollup-plugin-cleanup": "3.2.1",
     "rollup-plugin-watch": "1.0.4",
     "secretlint": "14.1.0",
