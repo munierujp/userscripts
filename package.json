@@ -36,7 +36,7 @@
     "rimraf": "6.1.4",
     "rollup": "4.29.2",
     "rollup-plugin-cleanup": "3.2.1",
-    "rollup-plugin-watch": "1.0.4",
+    "rollup-plugin-watch": "1.0.5",
     "secretlint": "14.1.0",
     "test-each": "7.0.0",
     "tslib": "2.8.1",
