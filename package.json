@@ -18,6 +18,23 @@
     "test": "node --test --import tsx/esm \"src/**/*.test.ts\"",
     "typecheck": "tsc -p tsconfig.test.json"
   },
+  "packageManager": "npm@12.2.3",
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": ">=26.6.0 <27",
+      "onFail": "error"
+    },
+    "packageManager": {
+      "name": "npm",
+      "version": ">=12.2.3 <13",
+      "onFail": "error"
+    }
+  },
+  "allowScripts": {
+    "esbuild": false,
+    "fsevents": false
+  },
   "engines": {
     "node": "26.6.0"
   },
