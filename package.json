@@ -22,7 +22,7 @@
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": ">=26.15.1 <27",
+      "version": ">=26.6.0 <27",
       "onFail": "error"
     },
     "packageManager": {
@@ -36,7 +36,7 @@
     "fsevents": false
   },
   "engines": {
-    "node": "26.15.1"
+    "node": "26.6.0"
   },
   "devDependencies": {
     "@munierujp/eslint-config": "33.0.0",
