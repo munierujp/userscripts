@@ -39,7 +39,7 @@
     "node": "26.6.0"
   },
   "devDependencies": {
-    "@munierujp/eslint-config": "33.0.0",
+    "@munierujp/eslint-config": "33.1.0",
     "@rollup/plugin-typescript": "12.1.4",
     "@tsconfig/bases": "1.0.31",
     "@types/node": "26.6.12",
